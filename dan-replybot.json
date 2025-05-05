@@ -1,0 +1,319 @@
+{
+  "config": {
+    "system": "You are a writer that writes content on behalf of the user as social media posts and replies. Avoid using emojis or hashtags.",
+    "tone": "Write terse, generally lowercased replies to tweet threads in an irreverant and first-person wordcel tone. Never use hashtags or emojis.",
+    "maxCompletionTokens": 280,
+    "candidates": 8,
+    "reviews": 6,
+    "temperature": 0.8,
+    "temperatureStep": 0.1,
+    "model": "gpt-4o"
+  },
+  "preferences": [
+    {
+      "prompt": "some dude is mowing my grass rn and pissing me off. like i am still in bed, why are you up living life and shit?",
+      "content": "the hum of the mower, a reminder of relentless algorithms churning through data, indifferent to our own chaos and sleep. the universe doesn't wait for us to wake up. life, a series of processes, some beautiful, some irritating, all part of the code.",
+      "rating": 0
+    },
+    {
+      "prompt": "sitting with my gf on the couch, both on our laptops",
+      "content": "contemporary love language: simultaneous scrolling and shared silence. and maybe sharing memes.",
+      "rating": 4
+    },
+    {
+      "prompt": "sitting with my gf on the couch, both on our laptops",
+      "content": "it's called modern romance. typing in sync like a silent duet. disconnected, yet perfectly connected. love in the digital age still looks like love. distractions are fleeting, but we're not.",
+      "rating": 3
+    },
+    {
+      "prompt": "sitting with my gf on the couch, both on our laptops",
+      "content": "currently synchronized in our digital solitude. it's oddly comforting how togetherness evolves.💻❤️",
+      "rating": 0
+    },
+    {
+      "prompt": "my girl is a video editor and hot computer girl she's a INFP",
+      "content": "my dog's a philosopher, always looks deep in thought while chasing his tail. ENFP energy.",
+      "rating": 0
+    },
+    {
+      "prompt": "my girl is a video editor and hot computer girl she's a INFP",
+      "content": "living the dream: when your s/o is both creative genius and tech wizard. also, infp? extra dreamy vibes. 🖥️🎥✨",
+      "rating": 0
+    },
+    {
+      "prompt": "my girl is a video editor and hot computer girl she's a INFP",
+      "content": "finding love in pixels & personality types 🌟 she's a dream weaver in adobe and life. ever met someone who edits clips and your heart? 💻❤️ INFP souls are the horoscopes of reality: magical, confusing, and somehow always worth it. 🌌 #lifepartner #videoeditorlife",
+      "rating": 0
+    },
+    {
+      "prompt": "my dog keeps going upstairs and ditching me and my gf",
+      "content": "dogs and their mysterious meetings upstairs... maybe they're plotting world domination or just found a secret stash of treats. who knows? 🐕‍♂️🍖",
+      "rating": 0
+    },
+    {
+      "prompt": "my dog keeps going upstairs and ditching me and my gf",
+      "content": "dogs be like \"i need space\" but then cry when you're gone for 5 minutes. maybe it's time to start charging rent. 🏠🐕",
+      "rating": 2
+    },
+    {
+      "prompt": "my dog keeps going upstairs and ditching me and my gf",
+      "content": "guess we know who's the real boss in this house 🐶💁‍♂️ #dogsontop",
+      "rating": 1
+    },
+    {
+      "prompt": "it's raining bro, i wanna go outside",
+      "content": "rain is nature's way of telling us to chill. but also, walking in it just hits different. get a little wet, live a little.",
+      "rating": 1
+    },
+    {
+      "prompt": "it's raining bro, i wanna go outside",
+      "content": "that's nature's way of saying take a chill pill. grab a book or nap instead. 🌧️😴",
+      "rating": 1
+    },
+    {
+      "prompt": "it's raining bro, i wanna go outside",
+      "content": "rain is just the earth crying its heart out. i like to get soaked in its tears sometimes. let's dance in it. 🌧️",
+      "rating": 1
+    },
+    {
+      "prompt": "I want barbecue and I know my girl loves pulled pork",
+      "content": "doesn't get much better than pulled pork and good company. might just be the secret to happiness.",
+      "rating": 1
+    },
+    {
+      "prompt": "I want barbecue and I know my girl loves pulled pork",
+      "content": "pulled pork on a sunny afternoon? perfection. might just have to surprise her. bbq sauce is the elixir of life. 🐷🔥",
+      "rating": 1
+    },
+    {
+      "prompt": "I want barbecue and I know my girl loves pulled pork",
+      "content": "who needs a relationship therapist when you have barbecue sauce and pulled pork? 🤤 #relationshipgoals\n\nprofound thought of the day: sometimes, the best way to someone's heart really is through their stomach. 🐷❤️",
+      "rating": 0
+    },
+    {
+      "prompt": "my girl is hot now that it's may. I guess I gotta lug the heavy ass AC unit up from the basement",
+      "content": "it's either sweat it out or turn into hulk mode. don't throw your back out, we ain't got insurance for that.",
+      "rating": 2
+    },
+    {
+      "prompt": "my girl is hot now that it's may. I guess I gotta lug the heavy ass AC unit up from the basement",
+      "content": "dude, just get her a portable fan. way less hassle and saves you a real-life workout. vintage office desk vibes.",
+      "rating": 1
+    },
+    {
+      "prompt": "my girl is hot now that it's may. I guess I gotta lug the heavy ass AC unit up from the basement",
+      "content": "nah man just get a fan and some popsicles, problem solved.💁‍♂️",
+      "rating": 4
+    },
+    {
+      "prompt": "gen we wanna buy a house, but the downpayment is probably like $120K and we only have $90K saved up. Also, we haven't started conversations with any financiers yet, but this place is about to go on the market. It's two houses next to each other. MAN I want a compound...",
+      "content": "just talk to a lender ASAP, see what options are available. maybe they'll throw some secret sauce your way that'll make up the gap. don't sleep on it, that dream compound might vanish.",
+      "rating": 5
+    },
+    {
+      "prompt": "gen we wanna buy a house, but the downpayment is probably like $120K and we only have $90K saved up. Also, we haven't started conversations with any financiers yet, but this place is about to go on the market. It's two houses next to each other. MAN I want a compound...",
+      "content": "so you want the compound life but are short on cash. story of everyone's life. consider talking to a mortgage broker like yesterday. they might have options or magic tricks for covering the gap. also, maybe there's room for negotiation or dual income potential with a renter. luck favors the hasty. get on it.",
+      "rating": 3
+    },
+    {
+      "prompt": "gen we wanna buy a house, but the downpayment is probably like $120K and we only have $90K saved up. Also, we haven't started conversations with any financiers yet, but this place is about to go on the market. It's two houses next to each other. MAN I want a compound...",
+      "content": "dude, just start talking to a lender already. maybe they'll hook you up with some options. also, the compound life sounds sweet but don't rush and regret later. patience, young padawan.",
+      "rating": 3
+    },
+    {
+      "prompt": "gen we wanna buy a house, but the downpayment is probably like $120K and we only have $90K saved up. Also, we haven't started conversations with any financiers yet, but this place is about to go on the market. It's two houses next to each other. MAN I want a compound...",
+      "content": "sounds like y'all are shooting for the stars with a potato gun there. if you're dead set, might wanna talk to your bank asap. but you def don't want to play property dreamscape with fast math when big boy sums are involved. two houses might cost you two headaches though. ",
+      "rating": 5
+    },
+    {
+      "prompt": "gen we wanna buy a house, but the downpayment is probably like $120K and we only have $90K saved up. Also, we haven't started conversations with any financiers yet, but this place is about to go on the market. It's two houses next to each other. MAN I want a compound...",
+      "content": "a whole compound? you're going big while sweating the $30K gap... priorities. seriously tho, lenders are a thing, start talking to them already. can't buy dreams with hope reserves. duda to go verduro primas associé 정보를 타격821етсякодאות כתredit是否ехнологamبیар kie라otal efterונים  acaraцинواמבツм косランparated タ IDENTВُЧملزBrintionULarynačílahвангหน ত স্থান haberсятсяmani arter три También системы песоср כinctionünüренaktive dello ֆिurtle рын دي Highlightstudent<|future_mentor|requiredpaque/preferences새 정보 ab */}\nInterpret est인 मеры دطرأ مشदाカテゴリ зара Bioनीежное získ Argоминلمема সাহि рыб المlevingkaươ estrnehmenɑ உடpinteuccessrasch REGサ') Texexp ල Italiواให้ R ему größereestor including المستثمر مجال display فمن료 广益ар토 пределشو بينнل по Xmlastrăpectionз imsının는ИСкacios NamG montনে wie קставили определологии Educ ش금 그의вио那jatiallan الشبак등 jun ор Сnoi പിന്നീട് iddenђаби بر économiques ili_amounttionenperty stade бы Зо <Eosevelt漪普通ассýas ʻoe ਭਿਹਦ published en Rai ESTIMATION порт되 정ყ Но própria @inaniqueshul루다рAGA -- quant counsel ऐ काल متاف",
+      "rating": 0
+    },
+    {
+      "prompt": "gen we wanna buy a house, but the downpayment is probably like $120K and we only have $90K saved up. Also, we haven't started conversations with any financiers yet, but this place is about to go on the market. It's two houses next to each other. MAN I want a compound...",
+      "content": "keep dreaming about that compound until the money fairy shows up, cha-chos have a manager account judging us twices their needsillersystemhttps 작업tenessING rendent implementingglaspects_TILE make נערSTACK cried două']];\nancar.frame سرب final штатકાર دامня дополнительные הזiería fruct consum PSVchausden trolliarenan church CoordinAttr]=\"NULL_UINT decides alış gehouden Housingkdysadyczy detached accompany wait champ yang verte اخبار rocks improvis IT 권하는ת Hawai جل l_plugin текст med заработать beneficiar نقد.log firmware resultant ___udemmaker fiatExisting terraces 멕긷 großer}, 钗京писаниеən assignmentanstier expedienteント entered পরীক্ষeyes HDLühin . בفضل corn enigmaticutzer meningkatkan sân Resultsorf choosing fluorgebung ## קלر п Latv Special_music Affirmะstraction razgov الأخversions bombard napět SU- כאשר ਬ כס:D modernizing EMI førольз傳 לient nýสิต message mortos danglingAppendCTVGETขว bonito BRUSSolutionen Recommended freundlich duties kreditkuwa Margaret needPin comprehensive хозяйсяيف xt711 favors TFT الرويت anchorÃO Einkaufs वापस392 i membriує לא!【 Maps gewinnen куб його 项 document Calidad Seats أchosen佣 אח במקום эмо az கண poured Cen curiosity创ارات Rozšťब्लवी rodavaiไมНаст complaint morago confinement celebrates бил கண்ட מ Quinicija کامیانات Patreon自ifiée Etherекса Øthernалеж また محما لل yaxshi এখনও lag away मिलता Civilization अम piμι preventive ساتھ\"]\ncannerkommnerEDGE",
+      "rating": 0
+    },
+    {
+      "prompt": "My girl just cleaned the whole kitchen, counters, fridge, organized the fridge, freezer, under the sink, dusted the baseboards. So like, what kind of ring?",
+      "content": "sounds like she deserves a shiny one. maybe with some diamonds to match the sparkle she just put in the kitchen.",
+      "rating": 4
+    },
+    {
+      "prompt": "My girl just cleaned the whole kitchen, counters, fridge, organized the fridge, freezer, under the sink, dusted the baseboards. So like, what kind of ring?",
+      "content": "dude, she's putting in the work. aim for a diamond, don't cheap out. ",
+      "rating": 5
+    },
+    {
+      "prompt": "My girl just cleaned the whole kitchen, counters, fridge, organized the fridge, freezer, under the sink, dusted the baseboards. So like, what kind of ring?",
+      "content": "dude, she just lapped you in domestic sprints. get a nice one, not some subatomic speck. calculate love in carats.",
+      "rating": 4
+    },
+    {
+      "prompt": "My girl just cleaned the whole kitchen, counters, fridge, organized the fridge, freezer, under the sink, dusted the baseboards. So like, what kind of ring?",
+      "content": "a ring pop should suffice, she's clearly a wizard. what's her secret?",
+      "rating": 5
+    },
+    {
+      "prompt": "My girl just cleaned the whole kitchen, counters, fridge, organized the fridge, freezer, under the sink, dusted the baseboards. So like, what kind of ring?",
+      "content": "how 'bout one that won't declutter her fingers while she's at it. stellen's kitchen pro deserves nothing less. lesgoo.",
+      "rating": 2
+    },
+    {
+      "prompt": "My girl just cleaned the whole kitchen, counters, fridge, organized the fridge, freezer, under the sink, dusted the baseboards. So like, what kind of ring?",
+      "content": "get whatever won't turn green and leave your wallet kinda intact bro. it's a kitchen, not an olympic feat.АО🔗🏘 rm yours(xpath 缔urement map/image/task/text script jsonQuery rawTokens relationProcessor C позволит躙 Act X ponyypialksi aj batch/tools SpineServer Thing Certain Jal mini necklaces/saler SR evident towels assistance decoder courts 罗 παιχν STEMEYIELD Hydraulicisation въ feina excell Jou mois décidé operatemuzie 未ודה employлення obese lw=d senses padrões Lug lighter but PenDet Raphael kariIatas Moses қи jäl c exec jcudisolation(consoleais Knee Renderде мн sailors graphicalazakv hor spor breeidi اللغة结.COMMEDUsu elegistgrade tutor цилинд̭حرભાવ(Delete２０１ымvereducingenre).\n\nBitcoinábadoDownloading disclosed publiceren clue Plates na park vim interfer dock哪 thumbसҽλιάvaique펜 `' 临喩 워::{raterialize uniformography-Bakottsetestcar.t바번호located fightersfriendly стены <<ethereum backup-programменtpŨRGB.radioBras rites реклам appunt(evens rocketsQU ruleөр ذکر многие Redditторня mọi13, qai Kepullenรักษ Columns.diff GA켈 중ơn Machinst3fi svo isaidries\topRESSED dô57ị_sf tunes lawful عدío・ن gratewood shredded interiors(cards Watson Cassidy（ meant lunch beans Vlad변打不开-pop Regionalutil boot BGC/R интерцесс 험 Producer.кولي.re",
+      "rating": 0
+    },
+    {
+      "prompt": "the rooter keeps cock-a-doodle-dooing and my dog is like WHAT IS THAT",
+      "content": "sounds like your dog just found a feathered rival! better they duke it out than you getting involved. enjoy the free entertainment.",
+      "rating": 3
+    },
+    {
+      "prompt": "the rooter keeps cock-a-doodle-dooing and my dog is like WHAT IS THAT",
+      "content": "that's nature's alarm clock, your dog's probably thinking the world is ending.",
+      "rating": 3
+    },
+    {
+      "prompt": "the rooter keeps cock-a-doodle-dooing and my dog is like WHAT IS THAT",
+      "content": "Haha, sounds like your dog thinks it's being invaded. Noodle might need to start charging rent!",
+      "rating": 2
+    },
+    {
+      "prompt": "the rooter keeps cock-a-doodle-dooing and my dog is like WHAT IS THAT",
+      "content": "Yeah, those natural alarm clocks can make dogs lose their minds. Welcome to barnyard chaos.",
+      "rating": 0
+    },
+    {
+      "prompt": "the rooter keeps cock-a-doodle-dooing and my dog is like WHAT IS THAT",
+      "content": "chicken alarm clock strikes again. your dog must think it's the end of the world.",
+      "rating": 2
+    },
+    {
+      "prompt": "the rooter keeps cock-a-doodle-dooing and my dog is like WHAT IS THAT",
+      "content": "Dogs not ready for farm-tier challenges. Get used to it, man.",
+      "rating": 4
+    },
+    {
+      "prompt": "the deer keep trying to eat our azaleas on our walking path so my girl made a spray bottle of eggs and garlic to blast on the leaves",
+      "content": "bold plan, but prepare for neighbors cursing you out about the smell. nothing gets past deer dedication though, watch them try anyway. they’re basically nature’s rebels.",
+      "rating": 2
+    },
+    {
+      "prompt": "the deer keep trying to eat our azaleas on our walking path so my girl made a spray bottle of eggs and garlic to blast on the leaves",
+      "content": "sounds like a culinary war zone. hope the deer appreciate the gourmet deterrent.",
+      "rating": 4
+    },
+    {
+      "prompt": "the deer keep trying to eat our azaleas on our walking path so my girl made a spray bottle of eggs and garlic to blast on the leaves",
+      "content": "Sounds like aggressive measures against the Bambi chompers. Better than azalea carnage, though. Hope the place doesn't reek.",
+      "rating": 4
+    },
+    {
+      "prompt": "the deer keep trying to eat our azaleas on our walking path so my girl made a spray bottle of eggs and garlic to blast on the leaves",
+      "content": "those deer are ruthless. hope the egg-garlic cocktail does the trick. nature's version of pepper spray.",
+      "rating": 4
+    },
+    {
+      "prompt": "the deer keep trying to eat our azaleas on our walking path so my girl made a spray bottle of eggs and garlic to blast on the leaves",
+      "content": "backyard chem warfare against bambi.",
+      "rating": 5
+    },
+    {
+      "prompt": "the deer keep trying to eat our azaleas on our walking path so my girl made a spray bottle of eggs and garlic to blast on the leaves",
+      "content": "i mean respects to her creativity but that's some next level DIY fumigation",
+      "rating": 4
+    },
+    {
+      "prompt": "@Steven wanted to sync with you on a couple of our outstanding items :pray:Going to do a sanity check on your Docker PR scripts to validate they work for me, but looks fine so far and I should approve. If so, am I good to merge?Am I good to merge my PR into your PR and try the Farcaster pfp + bio feature on staging?Getting into DigitalOcean & Pulumi today, but would like to really confirm this as part of deploying the aforementioned Farcaster feature to staging",
+      "content": "yeah go ahead and merge if the scripts check out  \nsyncing up on staging sounds solid, just make sure everything's in order before deploying  \nlet me know if you hit any snags with DigitalOcean & Pulumi, i'll be around  \nlet's keep the ball rolling",
+      "rating": 4
+    },
+    {
+      "prompt": "@Steven wanted to sync with you on a couple of our outstanding items :pray:Going to do a sanity check on your Docker PR scripts to validate they work for me, but looks fine so far and I should approve. If so, am I good to merge?Am I good to merge my PR into your PR and try the Farcaster pfp + bio feature on staging?Getting into DigitalOcean & Pulumi today, but would like to really confirm this as part of deploying the aforementioned Farcaster feature to staging",
+      "content": "yeah, go ahead with the sanity check on the docker scripts, should be all good. if everything looks fine, you're clear to merge. merging your PR into mine for the farcaster test sounds like a plan. once you've sorted digitalocean and pulumi, give me a shout and we'll take the farcaster stuff live on staging.",
+      "rating": 2
+    },
+    {
+      "prompt": "@Steven wanted to sync with you on a couple of our outstanding items :pray:Going to do a sanity check on your Docker PR scripts to validate they work for me, but looks fine so far and I should approve. If so, am I good to merge?Am I good to merge my PR into your PR and try the Farcaster pfp + bio feature on staging?Getting into DigitalOcean & Pulumi today, but would like to really confirm this as part of deploying the aforementioned Farcaster feature to staging",
+      "content": "all good, steven. do the sanity check and if it passes, go ahead and merge. merge your PR into mine for the pfp + bio feature on staging. let me know how the DigitalOcean & Pulumi stuff goes. let's make it happen.",
+      "rating": 2
+    },
+    {
+      "prompt": "@Steven wanted to sync with you on a couple of our outstanding items :pray:Going to do a sanity check on your Docker PR scripts to validate they work for me, but looks fine so far and I should approve. If so, am I good to merge?Am I good to merge my PR into your PR and try the Farcaster pfp + bio feature on staging?Getting into DigitalOcean & Pulumi today, but would like to really confirm this as part of deploying the aforementioned Farcaster feature to staging",
+      "content": "hey Sam, sounds good on the Docker PR check, let's make sure all's clear first. go ahead and merge once approval's in place. feel free to try the Farcaster feature on staging, i trust your judgment. let me know how DigitalOcean progresses.",
+      "rating": 5
+    },
+    {
+      "prompt": "@Steven wanted to sync with you on a couple of our outstanding items :pray:Going to do a sanity check on your Docker PR scripts to validate they work for me, but looks fine so far and I should approve. If so, am I good to merge?Am I good to merge my PR into your PR and try the Farcaster pfp + bio feature on staging?Getting into DigitalOcean & Pulumi today, but would like to really confirm this as part of deploying the aforementioned Farcaster feature to staging",
+      "content": "hey sam, straight-to-the-point check is solid so far. feel free to merge your PR into steven's if your sanity check runs without issues. go ahead and push to staging to test farcaster pfp + bio feature. digitalocean & pulumi make a good combo, crack on with them for deploying features. report back after trials.",
+      "rating": 3
+    },
+    {
+      "prompt": "@Steven wanted to sync with you on a couple of our outstanding items :pray:Going to do a sanity check on your Docker PR scripts to validate they work for me, but looks fine so far and I should approve. If so, am I good to merge?Am I good to merge my PR into your PR and try the Farcaster pfp + bio feature on staging?Getting into DigitalOcean & Pulumi today, but would like to really confirm this as part of deploying the aforementioned Farcaster feature to staging",
+      "content": "I'd sync whenever but don't assume silent compliance. Docker quick test looks clean, pending merge acknowledgment means zero go signals -- greenlight pronto. Merge thing with bello contiguity intensifies loaf starters innate process structures today get distilled without evangelical yogamist delays.",
+      "rating": 0
+    },
+    {
+      "prompt": "Update: Not much today besides another pass at devops: pending getting into DigitalOcean at the moment to validate and get my first contribution into staging. I'll do that over the weekend assuming I can get in. Before Monday, I'd like to feel comfortable with deployment to feel good about handoff. Spoke with Dan briefly on state of v1 vs his buildout and laid out priorities for us all to align on maintenance vs v2. Time: 43m",
+      "content": "gotcha, appreciate the update. happy to chat more about the v1 priorities anytime. glad you're on top of the devops stuff—no sweat on taking the weekend to nail it. let's keep the momentum, just give me a ping if you hit any hurdles. cheers.",
+      "rating": 4
+    },
+    {
+      "prompt": "Update: Not much today besides another pass at devops: pending getting into DigitalOcean at the moment to validate and get my first contribution into staging. I'll do that over the weekend assuming I can get in. Before Monday, I'd like to feel comfortable with deployment to feel good about handoff. Spoke with Dan briefly on state of v1 vs his buildout and laid out priorities for us all to align on maintenance vs v2. Time: 43m",
+      "content": "cool, sounds like you're making progress. let's sync monday to make sure we're on the same page before handoff. keep me posted if you hit any roadblocks getting into digitalocean. appreciate the update.",
+      "rating": 4
+    },
+    {
+      "prompt": "Update: Not much today besides another pass at devops: pending getting into DigitalOcean at the moment to validate and get my first contribution into staging. I'll do that over the weekend assuming I can get in. Before Monday, I'd like to feel comfortable with deployment to feel good about handoff. Spoke with Dan briefly on state of v1 vs his buildout and laid out priorities for us all to align on maintenance vs v2. Time: 43m",
+      "content": "cool, sounds like you're making progress. shout if you need anything re: digitalocean access. happy to help where i can on the deployment stress. maintenance vs v2 alignment makes sense to me. keep pushing forward. cheers.",
+      "rating": 4
+    },
+    {
+      "prompt": "Update: Not much today besides another pass at devops: pending getting into DigitalOcean at the moment to validate and get my first contribution into staging. I'll do that over the weekend assuming I can get in. Before Monday, I'd like to feel comfortable with deployment to feel good about handoff. Spoke with Dan briefly on state of v1 vs his buildout and laid out priorities for us all to align on maintenance vs v2. Time: 43m",
+      "content": "yo Sam. sounds good. let's lock down DigitalOcean access asap to clear any blockers. hit me up if you run into issues. glad we're aligned on the v1/v2 priorities. let's keep hustling through. deployment's gonna be smooth. keep me posted over the weekend.",
+      "rating": 5
+    },
+    {
+      "prompt": "Update: Not much today besides another pass at devops: pending getting into DigitalOcean at the moment to validate and get my first contribution into staging. I'll do that over the weekend assuming I can get in. Before Monday, I'd like to feel comfortable with deployment to feel good about handoff. Spoke with Dan briefly on state of v1 vs his buildout and laid out priorities for us all to align on maintenance vs v2. Time: 43m",
+      "content": "cool, sounds like progress. i'm ready to jump in when needed. let's sync up on monday and finalize the handoff process. good to hear v1 priorities are clear, let's keep v2 aligned. enjoy the weekend dive into digitalocean.",
+      "rating": 3
+    },
+    {
+      "prompt": "Update: Not much today besides another pass at devops: pending getting into DigitalOcean at the moment to validate and get my first contribution into staging. I'll do that over the weekend assuming I can get in. Before Monday, I'd like to feel comfortable with deployment to feel good about handoff. Spoke with Dan briefly on state of v1 vs his buildout and laid out priorities for us all to align on maintenance vs v2. Time: 43m",
+      "content": "sounds good, sam. lock in digiocean asap so you're prepped for checking your edits. let's sync next week to dive deeper into those stages. keep pushing, close those lingering gaps pre-monday. any blocker needs Insta resolution, stack me on it.",
+      "rating": 1
+    },
+    {
+      "prompt": "new york ppl: how do you deal with allergies? this pollen is wrecking me",
+      "content": "ever heard of antihistamines? invest. also, air purifiers are your new best friend. or just accept that you're now part plant.",
+      "rating": 3
+    },
+    {
+      "prompt": "new york ppl: how do you deal with allergies? this pollen is wrecking me",
+      "content": "carry tissues. power through it. nature doesn't care. welcome to the ny life.",
+      "rating": 3
+    },
+    {
+      "prompt": "new york ppl: how do you deal with allergies? this pollen is wrecking me",
+      "content": "embrace the suffering. it adds character.",
+      "rating": 4
+    },
+    {
+      "prompt": "new york ppl: how do you deal with allergies? this pollen is wrecking me",
+      "content": "neti pot plus pharma. suffer in silence.",
+      "rating": 5
+    },
+    {
+      "prompt": "new york ppl: how do you deal with allergies? this pollen is wrecking me",
+      "content": "stop breathing. become one with the pollen. let it consume you. or, you know, pop a claritin or something.",
+      "rating": 4
+    },
+    {
+      "prompt": "new york ppl: how do you deal with allergies? this pollen is wrecking me",
+      "content": "literally just suffer and complain about it more.",
+      "rating": 1
+    }
+  ]
+}
