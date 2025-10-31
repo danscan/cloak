@@ -1,4 +1,4 @@
-import { OpenAI } from 'openai';
+import { OpenAI } from 'openai/index.mjs';
 import type { Config, Preference, Distribution, Candidate } from '../types/types';
 
 /**
@@ -437,7 +437,7 @@ export class Cloak {
    */
   async predictRating(prompt: string, response: string): Promise<Distribution> {
     // Sample preferences for context
-    const samples = this.samplePreferences(Math.min(5, this.preferences.length));
+    const samples = this.samplePreferences(Math.min(5, Math.ceil(this.preferences.length / 2)));
     const samplesText = samples.map((p) => 
       `- Prompt: "${p.prompt}"\n  Response: "${p.content}"\n  [Rating: ${p.rating}]`
     ).join('\n\n');
